@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Paws Pet Care</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#4CAF50,#2E8B57);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+nav{
+    background:#222;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#4CAF50;
+}
+
+section{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 12px rgba(0,0,0,.1);
+    margin-bottom:30px;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.service{
+    background:#4CAF50;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.service:hover{
+    transform:translateY(-5px);
+    background:#2E8B57;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button{
+    background:#4CAF50;
+    color:white;
+    border:none;
+    padding:14px;
+    font-size:17px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2E8B57;
+}
+
+.tip{
+    background:#fff8dc;
+    border-left:6px solid orange;
+    padding:18px;
+    margin-top:20px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+@media(max-width:700px){
+header h1{
+font-size:32px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>🐾 Happy Paws Pet Care</h1>
+<p>Your Pet's Health, Happiness & Comfort</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<div class="card">
+<h2>About Us</h2>
+<br>
+<p>
+Happy Paws Pet Care provides professional grooming, veterinary guidance,
+pet boarding, nutrition advice, and pet training services.
+Our goal is to keep every pet healthy, happy, and loved.
+</p>
+
+<div class="tip">
+💡 Daily Pet Care Tip:
+<span id="petTip">Click the button below to get a pet care tip.</span>
+</div>
+
+<br>
+
+<button onclick="showTip()">Show Pet Care Tip</button>
+
+</div>
+</section>
+
+<section id="services">
+
+<h2>Our Services</h2>
+<br>
+
+<div class="services">
+
+<div class="service">
+<h3>🐶 Grooming</h3>
+<p>Professional bathing and grooming for pets.</p>
+</div>
+
+<div class="service">
+<h3>🩺 Health Checkup</h3>
+<p>Regular health monitoring and vaccinations.</p>
+</div>
+
+<div class="service">
+<h3>🏠 Pet Boarding</h3>
+<p>Safe and comfortable temporary pet care.</p>
+</div>
+
+<div class="service">
+<h3>🎾 Pet Training</h3>
+<p>Basic obedience and behavior training.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2>Pet Gallery</h2>
+<br>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=600" alt="Dog">
+
+<img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=600" alt="Cat">
+
+<img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600" alt="Puppy">
+
+<img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=600" alt="Pet">
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="card">
+
+<h2>Book an Appointment</h2>
+<br>
+
+<form id="appointmentForm">
+
+<input type="text" placeholder="Owner Name" required>
+
+<input type="text" placeholder="Pet Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<textarea rows="4" placeholder="Tell us about your pet"></textarea>
+
+<button type="submit">Book Appointment</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Happy Paws Pet Care | Made with HTML, CSS & JavaScript</p>
+
+</footer>
+
+<script>
+
+const tips=[
+"🐶 Give your pet fresh water every day.",
+"🐱 Brush your pet regularly to keep its coat healthy.",
+"🩺 Visit the veterinarian for regular checkups.",
+"🎾 Exercise your pet daily for good physical health.",
+"🥩 Feed your pet a balanced and nutritious diet.",
+"❤️ Spend quality time with your pet every day."
+];
+
+function showTip(){
+
+let random=Math.floor(Math.random()*tips.length);
+
+document.getElementById("petTip").innerHTML=tips[random];
+
+}
+
+document.getElementById("appointmentForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+alert("🎉 Appointment Booked Successfully!\nThank you for choosing Happy Paws Pet Care.");
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
